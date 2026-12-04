@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional profile, digital services, and expertise of Hadassah Light.">
+  <meta name="theme-color" content="#164b3a">
+  <title>Hadassah Light — Professional Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --forest: #164b3a; --forest-deep: #10382d; --gold: #c6a15b; --ivory: #f7f3e8; --ink: #26372e; --muted: #68746b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 20px; color: var(--ink); background: #e9e7dc; font: 14px/1.65 "DM Sans", Arial, sans-serif; }
+    a { color: inherit; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; width: min(940px, 100%); margin: 0 auto 15px; color: #536157; font-size: 11px; }
+    .toolbar a { text-decoration: none; }
+    .print-button { padding: 9px 14px; border: 1px solid var(--forest); color: var(--forest); background: transparent; cursor: pointer; font: 600 10px "DM Sans", Arial, sans-serif; }
+    .print-button:hover { color: var(--ivory); background: var(--forest); }
+    .resume { display: grid; grid-template-columns: 31% 69%; width: min(940px, 100%); min-height: 920px; margin: auto; overflow: hidden; background: #fffefa; box-shadow: 0 22px 65px rgba(27, 45, 35, .15); }
+    .sidebar { position: relative; display: flex; flex-direction: column; padding: 34px 27px 28px; color: var(--ivory); background: var(--forest); }
+    .sidebar::before { position: absolute; top: -55px; right: -85px; width: 185px; height: 185px; border: 1px solid rgba(198,161,91,.38); border-radius: 50%; content: ""; }
+    .portrait-wrap { position: relative; width: 100%; aspect-ratio: 4 / 4.2; margin-bottom: 25px; padding: 7px; border: 1px solid rgba(198,161,91,.8); }
+    .portrait-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center 27%; }
+    .sidebar-kicker { margin: 0 0 9px; color: #dfc681; font-size: 8px; font-weight: 700; letter-spacing: .19em; }
+    h1 { margin: 0; color: var(--ivory); font: 500 41px/.99 "Playfair Display", Georgia, serif; letter-spacing: -.035em; }
+    h1 span { color: #dfc681; font-style: italic; }
+    .role { margin: 12px 0 25px; color: #d3ded5; font: italic 14px "Playfair Display", Georgia, serif; }
+    .side-section { position: relative; z-index: 1; margin-top: 21px; }
+    .side-section h2 { margin: 0 0 10px; padding-bottom: 7px; border-bottom: 1px solid rgba(247,243,232,.23); color: #dfc681; font-size: 8px; letter-spacing: .17em; text-transform: uppercase; }
+    .contact-list, .side-list { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
+    .contact-list li, .side-list li { color: #e0e8df; font-size: 9px; line-height: 1.55; overflow-wrap: anywhere; }
+    .contact-list a { text-decoration: none; }
+    .side-list li::before { margin-right: 7px; color: var(--gold); content: "✳"; font-size: 8px; }
+    .side-note { margin-top: auto; padding-top: 24px; color: #b7c8b9; font: italic 11px/1.7 "Playfair Display", Georgia, serif; }
+    .main-content { padding: 45px 47px 34px; }
+    .section-label { display: flex; align-items: center; gap: 9px; color: var(--forest); font-size: 8px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .section-label::before { width: 23px; height: 1px; background: var(--gold); content: ""; }
+    .intro h2 { margin: 16px 0 12px; color: var(--forest); font: 500 33px/1.13 "Playfair Display", Georgia, serif; letter-spacing: -.025em; }
+    .intro h2 em { color: #a78548; font-weight: 400; }
+    .intro p { margin: 0; color: #68746b; font-size: 11px; line-height: 1.85; }
+    .main-section { margin-top: 27px; }
+    .main-section h3 { display: flex; align-items: center; gap: 11px; margin: 0 0 13px; color: var(--forest); font: 500 19px "Playfair Display", Georgia, serif; }
+    .main-section h3::after { height: 1px; flex: 1; background: #e3e0d4; content: ""; }
+    .focus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .focus-item { min-height: 65px; padding: 11px 12px; border: 1px solid #e8e5d9; background: #fbfaf5; }
+    .focus-item strong { display: block; color: #394f42; font: 500 12px/1.35 "Playfair Display", Georgia, serif; }
+    .focus-item span { display: block; margin-top: 4px; color: #7a8379; font-size: 8px; line-height: 1.5; }
+    .tool-groups { display: grid; gap: 11px; }
+    .tool-group { display: grid; grid-template-columns: 112px 1fr; gap: 10px; align-items: start; }
+    .tool-group h4 { margin: 3px 0 0; color: #58675d; font-size: 9px; font-weight: 700; }
+    .pills { display: flex; flex-wrap: wrap; gap: 5px; }
+    .pills span { padding: 4px 7px; border: 1px solid #dfe3d8; color: #526457; background: #f4f6ef; font-size: 8px; line-height: 1.3; }
+    .approach { padding: 14px 15px; border-left: 2px solid var(--gold); background: #f4f3ec; color: #647066; font-size: 9px; line-height: 1.7; }
+    .approach strong { color: var(--forest); }
+    .cv-footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 27px; padding-top: 11px; border-top: 1px solid #e4e0d3; color: #8a9085; font-size: 8px; }
+    @media (max-width: 700px) {
+      body { padding: 14px 10px; }
+      .resume { grid-template-columns: 1fr; }
+      .sidebar { display: grid; grid-template-columns: 116px 1fr; gap: 5px 18px; padding: 24px; }
+      .portrait-wrap { grid-row: span 2; margin: 0; }
+      .role { margin: 8px 0 12px; }
+      .side-section { margin-top: 12px; }
+      .side-note { margin-top: 6px; padding-top: 7px; }
+      .main-content { padding: 30px 24px; }
+      .intro h2 { font-size: 29px; }
+      .tool-group { grid-template-columns: 1fr; gap: 5px; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { padding: 0; background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .toolbar { display: none; }
+      .resume { display: grid; grid-template-columns: 31% 69%; width: 210mm; min-height: 297mm; box-shadow: none; }
+      .sidebar { display: flex; gap: 0; }
+      .portrait-wrap { grid-row: auto; margin-bottom: 7mm; }
+      .role { margin: 3mm 0 6mm; }
+      .side-section { margin-top: 5mm; }
+      .side-note { margin-top: auto; padding-top: 6mm; }
+      .sidebar { padding: 12mm 8mm 9mm; }
+      .main-content { padding: 13mm 12mm 9mm; }
+      .main-section { margin-top: 6mm; }
+      .focus-item { min-height: 15mm; }
+      .tool-group { grid-template-columns: 27mm 1fr; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to portfolio</a>
+    <button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+  <main class="resume">
+    <aside class="sidebar">
+      <div class="portrait-wrap"><img src="assets/hadassah-light-profile.jpg" alt="Hadassah Light"></div>
+      <div class="identity">
+        <p class="sidebar-kicker">DIGITAL · CREATIVE · AUTOMATION</p>
+        <h1>Hadassah<br><span>Light</span></h1>
+        <p class="role">Digital Creative Specialist</p>
+      </div>
+      <section class="side-section">
+        <h2>Get in touch</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:hadassahlight@gmail.com">hadassahlight@gmail.com</a></li>
+          <li><a href="tel:+2349077626061">+234 907 762 6061</a></li>
+          <li>Nigeria · Available worldwide</li>
+        </ul>
+      </section>
+      <section class="side-section">
+        <h2>Connect</h2>
+        <ul class="contact-list">
+          <li><a href="https://www.linkedin.com/in/hadassah-light-0a89883b1">LinkedIn profile</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61552572779242">Facebook profile</a></li>
+        </ul>
+      </section>
+      <section class="side-section">
+        <h2>Professional strengths</h2>
+        <ul class="side-list">
+          <li>Creative problem-solving</li>
+          <li>Clear, thoughtful communication</li>
+          <li>Technology with a human focus</li>
+          <li>Practical, growth-minded solutions</li>
+        </ul>
+      </section>
+      <p class="side-note">“Good digital work should feel clear, considered, and genuinely useful.”</p>
+    </aside>
+    <div class="main-content">
+      <header class="intro">
+        <div class="section-label">Professional profile · Nigeria</div>
+        <h2>Thoughtful digital work.<br><em>Made to move business forward.</em></h2>
+        <p>Multidisciplinary digital creative combining web development, design, content, and automation to help people and businesses build a stronger online presence and work smarter.</p>
+      </header>
+      <section class="main-section">
+        <h3>Areas of expertise</h3>
+        <div class="focus-grid">
+          <div class="focus-item"><strong>Web &amp; application development</strong><span>Responsive websites and practical digital experiences.</span></div>
+          <div class="focus-item"><strong>AI &amp; business automation</strong><span>Connected workflows that reduce repetitive work.</span></div>
+          <div class="focus-item"><strong>Social media &amp; content</strong><span>Platform management and thoughtful content strategy.</span></div>
+          <div class="focus-item"><strong>Graphic design &amp; branding</strong><span>Visual identities and brand communication.</span></div>
+          <div class="focus-item"><strong>Video &amp; creative production</strong><span>Branded video edits and digital storytelling.</span></div>
+          <div class="focus-item"><strong>Digital strategy</strong><span>Practical technology-led ideas for business growth.</span></div>
+        </div>
+      </section>
+      <section class="main-section">
+        <h3>Tools &amp; technologies</h3>
+        <div class="tool-groups">
+          <div class="tool-group"><h4>Development</h4><div class="pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Responsive design</span></div></div>
+          <div class="tool-group"><h4>Automation &amp; AI</h4><div class="pills"><span>Make.com</span><span>n8n</span><span>Zapier</span><span>OpenAI API</span><span>REST APIs</span><span>Webhooks</span><span>GoHighLevel</span></div></div>
+          <div class="tool-group"><h4>Creative</h4><div class="pills"><span>Canva</span><span>Graphic design</span><span>Video editing</span><span>Brand identity</span></div></div>
+          <div class="tool-group"><h4>Business</h4><div class="pills"><span>Social media</span><span>Content strategy</span><span>CRM integration</span><span>Digital marketing</span></div></div>
+        </div>
+      </section>
+      <section class="main-section">
+        <h3>How I work</h3>
+        <div class="approach"><strong>Listen.</strong> Understand the goal. <strong>Plan.</strong> Find a clear path forward. <strong>Create.</strong> Build with care and attention to detail. <strong>Support.</strong> Deliver a useful result and help with what comes next.</div>
+      </section>
+      <footer class="cv-footer"><span>Hadassah Light · Digital Creative Specialist</span><span>hadassahlight@gmail.com</span></footer>
+    </div>
+  </main>
+</body>
+</html>
